@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Contato+</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Lista Contato+</h1>
+    <div class="top-bar">
+        <button class="add-contact-btn" onclick="openModal()">➕ Adicionar Contato</button>
+    </div>
+    <div class="container">
+        <div class="left-panel">
+            <h3><strong>Contatos</strong></h3>
+            <ul id="contact-list"></ul>
+        </div>
+        <div class="right-panel" id="contact-details">
+            <div class="no-selection">
+                <p>👤 Selecione um contato à esquerda para ver os detalhes.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="add-modal">
+        <div class="modal-content">
+            <h3>Adicionar Novo Contato</h3>
+            <form id="add-form">
+                <input type="text" id="modal-name" placeholder="Nome" required>
+                <input type="email" id="modal-email" placeholder="E-mail" required>
+                <input type="tel" id="modal-phone" placeholder="Telefone" required>
+                <label for="modal-image">Coloque imagem:</label>
+                <input type="file" id="modal-image" accept="image/*">
+                <div class="buttons">
+                    <button type="submit">➕ Adicionar</button>
+                    <button type="button" class="cancel-btn" onclick="closeModal()">❌ Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p style="color: whitesmoke; font-size: 10px; text-align: center;">&copy; 2025 Gabriel Campos. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
